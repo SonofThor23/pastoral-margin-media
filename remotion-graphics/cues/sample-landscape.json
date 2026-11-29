@@ -1,0 +1,11 @@
+{
+  "format": "landscape",
+  "note": "Demo cue sheet. Times are seconds on the cut body. Point text comes from the blog headings; Scripture is ESV, quoted word for word.",
+  "cues": [
+    { "type": "LowerThird", "at": 1.0, "seconds": 6, "props": { "name": "Kris Sorensen", "title": "Pastor  |  Pastoral Margin" } },
+    { "type": "Point", "at": 7.6, "seconds": 4.5, "props": { "text": "Every Sunday has a passage", "number": 1 } },
+    { "type": "Scripture", "at": 12.8, "seconds": 8.5, "props": { "reference": "Proverbs 16:9", "text": "The heart of man plans his way, but the LORD establishes his steps.", "translation": "ESV" } },
+    { "type": "Callout", "at": 21.8, "seconds": 5, "props": { "label": "This week", "text": "One page, five Sundays, one hour.", "highlight": "one hour", "side": "left" } },
+    { "type": "Point", "at": 27.2, "seconds": 4.5, "props": { "text": "Planning ahead isn't a lack of faith" } }
+  ]
+}
