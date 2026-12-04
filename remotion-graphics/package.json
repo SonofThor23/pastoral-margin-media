@@ -1,0 +1,25 @@
+{
+  "name": "pastoral-margin-graphics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated Remotion overlays (lower third, Scripture, Point, callout, end card) for Pastoral Margin vlogs and Shorts",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:cues": "node scripts/render-cues.mjs",
+    "stills": "node scripts/render-stills.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

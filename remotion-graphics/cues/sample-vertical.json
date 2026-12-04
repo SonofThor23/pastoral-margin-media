@@ -1,0 +1,9 @@
+{
+  "format": "vertical",
+  "note": "Demo for a Short or Reel. The middle title box shows for the first 7 s, so cues start after 8 s and sit in the band above the platform captions.",
+  "cues": [
+    { "type": "Point", "at": 8.5, "seconds": 4.5, "props": { "text": "Guard your moral authority" } },
+    { "type": "Scripture", "at": 15.0, "seconds": 8, "props": { "reference": "Proverbs 22:1", "text": "A good name is to be chosen rather than great riches, and favor is better than silver or gold.", "translation": "ESV" } },
+    { "type": "Callout", "at": 25.0, "seconds": 5, "props": { "label": "Remember", "text": "Trust takes years to build.", "highlight": "years" } }
+  ]
+}
